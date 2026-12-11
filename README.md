@@ -1,29 +1,28 @@
-﻿# Zeen AI Plug – ZAP-010A Hardware Files
+﻿# Zeen AI Plug – ZAP-010A Hardware Design
 
 ## Project Overview
-This repository contains selected KiCad hardware design files for educational and engineering portfolio reference.
+This project is my KiCad implementation of the Zeen AI Plug concept. I referred to the original public project for understanding the overall concept and functionality.
 
-## Included Files
+## My Contributions
+- Created the circuit schematic in KiCad.
+- Carried out component placement on the PCB myself.
+- Reviewed the PCB layout using KiCad PCB Editor.
+- Inspected the board in KiCad 3D Viewer.
+- Exported the PCB 3D model in STEP format.
+
+## Reference Project and Credit
+**Original Project:** Zeen AI Plug
+**Original Author:** Md Ammar Maniyar (Ampnics)
+**Reference Repository:** https://github.com/ampnics/Zeen-AI-Plug
+
+The original project was used as a reference for learning and understanding the design concept. The schematic and component placement in this ZAP-010A implementation were completed by me.
+
+Credit is given to the original author for the reference project. This repository documents my own engineering learning and design work.
+
+## Project Files
 - `ZAP-010A.kicad_sch` – KiCad schematic
 - `ZAP-010A.kicad_pcb` – KiCad PCB layout
-- `ZAP-010A.step` – Exported 3D STEP model
-
-## Original Project and Attribution
-
-This design is based on the Zeen-AI-Plug project by **Md Ammar Maniyar (Ampnics)**.
-
-Original source:
-https://github.com/ampnics/Zeen-AI-Plug
-
-The original project's README identifies the project as MIT-licensed and states that reuse and redistribution are permitted with attribution. Refer to the original repository for its licence and notices.
-
-This repository is an educational portfolio reference. I do not claim authorship of the original circuit or PCB design.
-
-## Learning Activities
-- Opened and reviewed the schematic in KiCad.
-- Inspected the PCB layout.
-- Explored the PCB in the KiCad 3D Viewer.
-- Exported the 3D board model in STEP format.
+- `ZAP-010A.step` – 3D STEP model
 
 ## Safety Notice
-The original project documentation warns that the design operates with AC mains voltage. This repository is provided for educational reference, not as a certified or safety-validated product.
+This project involves AC mains voltage. The files are shared for educational and portfolio purposes and should not be considered a certified or safety-validated product.
